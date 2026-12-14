@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -9,55 +9,173 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
   <style>
-    body { font-family: "Inter", system-ui, sans-serif; }
+    body { font-family: "Inter", system-ui, -apple-system, sans-serif; }
     .font-outfit { font-family: "Outfit", sans-serif; }
     .font-mono-tech { font-family: "JetBrains Mono", monospace; }
   </style>
 </head>
 <body class="bg-[#0B1114] text-white antialiased selection:bg-[#00D084] selection:text-[#0B1114]">
-  <div class="min-h-screen flex flex-col justify-between max-w-5xl mx-auto px-6 py-10">
-    <header class="flex items-center justify-between">
-      <div class="flex items-center gap-3">
-        <svg class="w-9 h-9" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+
+  <!-- Top Navigation -->
+  <header class="sticky top-0 z-30 bg-[#0B1114]/90 backdrop-blur-md border-b border-white/10">
+    <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3">
+        <svg class="w-8 h-8 shrink-0" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
           <path d="M 12 86 L 12 50 A 38 38 0 0 1 50 12 L 58 12 L 47 25 A 25 25 0 0 0 25 50 L 25 73 Z" fill="#FFFFFF" />
           <path d="M 88 14 L 88 50 A 38 38 0 0 1 50 88 L 42 88 L 53 75 A 25 25 0 0 0 75 50 L 75 27 Z" fill="#FFFFFF" />
           <path d="M 37 35 L 51 35 L 63 65 L 49 65 Z" fill="#00D084" />
         </svg>
-        <div>
-          <div class="font-outfit font-semibold text-xl tracking-tight">Nisagara</div>
-          <div class="text-[10px] font-semibold tracking-[0.28em] text-[#00D084]">DIGITAL &amp; AI ADVISORY</div>
+        <div class="leading-none">
+          <div class="font-outfit font-semibold text-lg tracking-tight text-white">Nisagara</div>
+          <div class="text-[9px] font-semibold tracking-[0.28em] text-[#00D084] mt-0.5">DIGITAL &amp; AI ADVISORY</div>
+        </div>
+      </a>
+
+      <nav class="flex items-center gap-6 text-xs font-medium text-slate-300">
+        <a href="#index" class="hover:text-white transition hidden sm:inline">Topic Index</a>
+        <a href="#focus" class="hover:text-white transition hidden sm:inline">Focus Areas</a>
+        <a href="https://github.com/nisagara" class="px-3.5 py-2 rounded-lg bg-white text-[#0B1114] font-semibold hover:bg-[#00D084] transition">
+          GitHub Org
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero: Asymmetric Editorial Split -->
+  <section class="border-b border-white/10">
+    <div class="max-w-6xl mx-auto px-6 py-20 lg:py-28 grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+      <div class="lg:col-span-7 space-y-6">
+        <p class="font-mono-tech text-xs uppercase tracking-[0.2em] text-[#00D084]">
+          Nisagara Open-Source &amp; AI Lab
+        </p>
+        <h1 class="font-outfit text-4xl sm:text-5xl lg:text-[54px] font-semibold tracking-tight leading-[1.08] text-white">
+          Practical AI systems and software architecture, built in the open.
+        </h1>
+        <p class="text-slate-300 text-base sm:text-lg leading-relaxed max-w-xl">
+          We research, fork, and maintain production tooling across coding agents, generative video, interface design, and local LLM inference.
+        </p>
+        <div class="pt-2 flex flex-wrap items-center gap-3">
+          <a href="https://github.com/orgs/nisagara/repositories" class="px-5 py-3 rounded-lg bg-[#00D084] text-[#0B1114] text-sm font-bold hover:opacity-90 transition">
+            Browse 84 Repositories
+          </a>
+          <a href="#index" class="px-5 py-3 rounded-lg border border-white/15 text-sm font-medium text-slate-200 hover:border-white/35 transition">
+            Explore by Topic
+          </a>
         </div>
       </div>
-      <a href="https://github.com/nisagara" class="px-4 py-2 rounded-xl bg-white/10 hover:bg-[#00D084] hover:text-[#0B1114] text-xs font-semibold transition">
-        GitHub Org →
-      </a>
-    </header>
 
-    <main class="py-16 space-y-8">
-      <div class="inline-flex items-center gap-2 text-xs font-mono-tech text-[#00D084] bg-[#102A24] px-3 py-1.5 rounded-full border border-[#047857]/40">
-        <span class="w-2 h-2 rounded-full bg-[#00D084]"></span>
-        AI &amp; BUSINESS DIGITALIZATION
-      </div>
-      <h1 class="font-outfit text-4xl sm:text-6xl font-bold tracking-tight max-w-3xl leading-[1.1]">
-        Turn enterprise data oceans into decisive AI advantage.
-      </h1>
-      <p class="text-slate-300 text-base sm:text-lg max-w-2xl leading-relaxed">
-        Strategic IT architecture, custom AI systems, and digital business transformation built for resilient growth.
-      </p>
-      <div class="flex flex-wrap gap-3 pt-2">
-        <a href="https://github.com/orgs/nisagara/repositories?q=topic%3Aai-agents" class="px-5 py-3 rounded-xl bg-[#00D084] text-[#0B1114] text-sm font-bold hover:opacity-90 transition">
-          Explore AI Agents
-        </a>
-        <a href="https://github.com/orgs/nisagara/repositories" class="px-5 py-3 rounded-xl border border-white/15 text-sm font-semibold hover:bg-white/5 transition">
-          All Repositories
-        </a>
-      </div>
-    </main>
+      <!-- Right Panel: Live Topic Index -->
+      <div id="index" class="lg:col-span-5 bg-[#102A24]/45 border border-white/10 rounded-xl p-6 space-y-4">
+        <div class="flex items-center justify-between pb-3 border-b border-white/10">
+          <span class="font-mono-tech text-xs font-semibold text-slate-300 uppercase tracking-wider">Repository Index</span>
+          <span class="font-mono-tech text-xs text-[#00D084]">5 Topics</span>
+        </div>
 
-    <footer class="pt-8 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-400">
-      <span>Nisagara — Digital &amp; AI Advisory</span>
-      <span class="font-mono-tech text-[#00D084]">nisagara.github.io</span>
-    </footer>
-  </div>
+        <div class="divide-y divide-white/10 text-sm">
+          <a href="https://github.com/orgs/nisagara/repositories?q=topic%3Aai-agents" class="py-3 flex items-center justify-between group">
+            <div>
+              <div class="font-mono-tech text-xs text-[#00D084] group-hover:underline">ai-agents</div>
+              <div class="text-slate-300 text-xs mt-0.5">Coding agents, skills &amp; orchestration</div>
+            </div>
+            <span class="font-mono-tech text-sm font-semibold text-white">23</span>
+          </a>
+
+          <a href="https://github.com/orgs/nisagara/repositories?q=topic%3Aai-video-motion" class="py-3 flex items-center justify-between group">
+            <div>
+              <div class="font-mono-tech text-xs text-[#00D084] group-hover:underline">ai-video-motion</div>
+              <div class="text-slate-300 text-xs mt-0.5">Video, motion, 3D &amp; game assets</div>
+            </div>
+            <span class="font-mono-tech text-sm font-semibold text-white">34</span>
+          </a>
+
+          <a href="https://github.com/orgs/nisagara/repositories?q=topic%3Aai-design-ui" class="py-3 flex items-center justify-between group">
+            <div>
+              <div class="font-mono-tech text-xs text-[#00D084] group-hover:underline">ai-design-ui</div>
+              <div class="text-slate-300 text-xs mt-0.5">UI systems, design tools &amp; code review</div>
+            </div>
+            <span class="font-mono-tech text-sm font-semibold text-white">13</span>
+          </a>
+
+          <a href="https://github.com/orgs/nisagara/repositories?q=topic%3Aai-llm-tools" class="py-3 flex items-center justify-between group">
+            <div>
+              <div class="font-mono-tech text-xs text-[#00D084] group-hover:underline">ai-llm-tools</div>
+              <div class="text-slate-300 text-xs mt-0.5">1-bit LLMs, scraping &amp; automation</div>
+            </div>
+            <span class="font-mono-tech text-sm font-semibold text-white">9</span>
+          </a>
+
+          <a href="https://github.com/orgs/nisagara/repositories?q=topic%3Aai-diffusion-music" class="py-3 flex items-center justify-between group">
+            <div>
+              <div class="font-mono-tech text-xs text-[#00D084] group-hover:underline">ai-diffusion-music</div>
+              <div class="text-slate-300 text-xs mt-0.5">ComfyUI, restoration &amp; audio synthesis</div>
+            </div>
+            <span class="font-mono-tech text-sm font-semibold text-white">5</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Light Surface Section: Cool Mist (#F3F7F6) -->
+  <section id="focus" class="bg-[#F3F7F6] text-[#0B1114] border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-6 py-20 space-y-12">
+      <div class="max-w-2xl space-y-2">
+        <p class="font-mono-tech text-xs font-semibold uppercase tracking-widest text-[#047857]">Focus Areas</p>
+        <h2 class="font-outfit text-3xl sm:text-4xl font-bold tracking-tight text-[#0B1114]">
+          From agentic workflows to production software.
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-px bg-slate-200 border border-slate-200 rounded-xl overflow-hidden">
+        <div class="bg-white p-8 space-y-2.5">
+          <span class="font-mono-tech text-xs text-[#047857] font-semibold">01 / AGENTIC ENGINEERING</span>
+          <h3 class="font-outfit text-xl font-bold text-[#0B1114]">Autonomous Coding &amp; Skill Systems</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Spec-driven development, multi-agent orchestration, and reusable skill harnesses for Claude Code, Codex, and Antigravity.
+          </p>
+        </div>
+
+        <div class="bg-white p-8 space-y-2.5">
+          <span class="font-mono-tech text-xs text-[#047857] font-semibold">02 / GENERATIVE MEDIA</span>
+          <h3 class="font-outfit text-xl font-bold text-[#0B1114]">Programmatic Video &amp; 3D Pipelines</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Code-first motion engines, Blender MCP integrations, ComfyUI workflows, and local audio generation.
+          </p>
+        </div>
+
+        <div class="bg-white p-8 space-y-2.5">
+          <span class="font-mono-tech text-xs text-[#047857] font-semibold">03 / INTERFACE &amp; QUALITY</span>
+          <h3 class="font-outfit text-xl font-bold text-[#0B1114]">Design Systems &amp; Anti-Slop Tooling</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Automated UI auditing, vector design tools, and hybrid AI code review systems built for high-contrast, human-grade interfaces.
+          </p>
+        </div>
+
+        <div class="bg-white p-8 space-y-2.5">
+          <span class="font-mono-tech text-xs text-[#047857] font-semibold">04 / INFRASTRUCTURE</span>
+          <h3 class="font-outfit text-xl font-bold text-[#0B1114]">Local Inference &amp; Enterprise Core</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            1-bit LLM inference, headless agent browsers, and clean-architecture backends for business digitalization.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-[#0B1114] text-slate-400">
+    <div class="max-w-6xl mx-auto px-6 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+      <div class="flex items-center gap-2.5">
+        <span class="font-outfit font-semibold text-white">Nisagara</span>
+        <span>·</span>
+        <span>Digital &amp; AI Advisory</span>
+      </div>
+      <div class="flex items-center gap-5 font-mono-tech">
+        <a href="https://github.com/nisagara" class="hover:text-[#00D084] transition">github.com/nisagara</a>
+        <a href="https://nisagara.github.io" class="text-[#00D084]">nisagara.github.io</a>
+      </div>
+    </div>
+  </footer>
+
 </body>
 </html>
